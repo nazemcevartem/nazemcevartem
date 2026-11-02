@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Артём Наземцев — Machine Learning &amp; AI</title>
+  <desc id="desc">Competitions, Engineering, Research. Абстрактный граф нейронной сети на тёмном фоне.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101820"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1020 140) rotate(90) scale(260 360)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94A3B8" fill-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#background)"/>
+    <rect x="700" width="500" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)"/>
+    <path d="M804 98L902 61M804 98L902 153M804 98L902 248M804 221L902 61M804 221L902 153M804 221L902 248M902 61L1015 100M902 61L1015 217M902 153L1015 100M902 153L1015 217M902 248L1015 100M902 248L1015 217M1015 100L1121 156M1015 217L1121 156" stroke="#5EEAD4" stroke-opacity=".17" stroke-width="1.5"/>
+    <path d="M804 221L902 153L1015 100L1121 156" stroke="#5EEAD4" stroke-opacity=".7" stroke-width="2"/>
+    <g fill="#132B30" stroke="#397571" stroke-width="1.5">
+      <circle cx="804" cy="98" r="8"/>
+      <circle cx="902" cy="61" r="8"/>
+      <circle cx="902" cy="248" r="8"/>
+      <circle cx="1015" cy="217" r="8"/>
+    </g>
+    <g fill="#5EEAD4">
+      <circle cx="804" cy="221" r="5"/>
+      <circle cx="902" cy="153" r="6"/>
+      <circle cx="1015" cy="100" r="6"/>
+    </g>
+    <circle cx="1121" cy="156" r="24" stroke="#5EEAD4" stroke-opacity=".15"/>
+    <circle cx="1121" cy="156" r="13" fill="#5EEAD4" fill-opacity=".12"/>
+    <circle cx="1121" cy="156" r="6" fill="#A7F3D0"/>
+    <rect x="48" y="48" width="32" height="3" rx="1.5" fill="#5EEAD4"/>
+    <text x="94" y="56" fill="#5EEAD4" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2.2">MACHINE LEARNING / AI</text>
+    <text x="48" y="150" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="-1.8">Артём Наземцев</text>
+    <text x="51" y="197" fill="#A9B8C7" font-family="Segoe UI, Arial, sans-serif" font-size="25">Competitions · Engineering · Research</text>
+    <text x="51" y="267" fill="#6E9296" font-family="Consolas, monospace" font-size="17">@nazemcevartem</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="17.5" stroke="#26363F"/>
+</svg>
