@@ -4,35 +4,55 @@
   <img src="./assets/profile-light.svg" alt="Артём Наземцев — Machine Learning & AI. Competitions · Engineering · Research." width="100%">
 </picture>
 
-Занимаюсь **competition ML** и прикладным искусственным интеллектом. Работаю с рекомендательными системами, текстом и изображениями; экспериментирую с **deep learning** и **reinforcement learning**.
+<p align="center">
+  <a href="https://www.kaggle.com/anazemcev"><b>Kaggle</b></a> &nbsp; · &nbsp;
+  <a href="https://t.me/artemnazemtsev">Telegram</a> &nbsp; · &nbsp;
+  <a href="https://github.com/nazemcevartem/nazemcevartem/blob/main/README.en.md">English</a>
+</p>
 
-Мне интересно соединять **ML engineering и research**: разбираться в методах, проверять идеи в экспериментах и доводить модели до работающих решений.
+Занимаюсь олимпиадной математикой и машинным обучением. На Kaggle меня особенно интересует, как отличить реальное улучшение модели от удачного разбиения данных.
 
-## Направления
+Сейчас изучаю **обучение с подкреплением** и **языковые модели**. Хочу разобраться, как трансформеры обучаются на примерах в контексте и когда можно ускорить генерацию без потери качества.
 
-| Область | Что делаю |
-| :--- | :--- |
-| **ML Competitions** | Анализ данных, feature engineering, градиентный бустинг и проверка гипотез по метрикам. |
-| **Recommender Systems** | Моделирование пользовательских предпочтений, признаки взаимодействий и прогнозирование оценок. |
-| **NLP & LLMs** | Текстовые эмбеддинги, трансформеры, дообучение и alignment языковых моделей. |
-| **Computer Vision** | Обработка изображений и видео, детекция, распознавание и оценка плотности объектов. |
-| **Deep Learning & RL** | Нейросетевые архитектуры, обучение агентов и эксперименты с функциями потерь и награды. |
-| **ML Engineering & Research** | Подготовка данных, обучение и инференс, сравнение подходов и интеграция моделей в приложения. |
+## Олимпиады и хакатоны · 2026
 
-## Стек
+| Результат | Соревнование |
+| --- | --- |
+| **Победитель** | [Заключительный этап ВсОШ по информатике](https://olimpiada.ru/vos2026/iikt), профиль «Искусственный интеллект» |
+| **Призёр** | [Всероссийская олимпиада по искусственному интеллекту](https://ai.edu.gov.ru/2026) |
+| **2-е место** | [Хакатон «Формула выбора»](https://ai-academy.ru/events/selection-formula/), трек «Продвинутые» · [ViberTeam](https://vbudushee.ru/about/news/akademiya-ii-dlya-shkolnikov-podvela-itogi-formuly-vybora-i-vektora-ii/) |
+| **Финалист** | [ВсОШ по математике](https://olimpiada.ru/vos2026/math) |
+| **Финалист** | [Национальная технологическая олимпиада](https://ntcontest.ru/tracks/nto-school/proekt-po-iskusstvennomu-intellektu/iskusstvennyy-intellekt/), профиль «Искусственный интеллект», сезон 2025/26 |
+| **Прошёл отбор** | [Northern Eurasia Olympiad in Artificial Intelligence (NEOAI)](https://cu.ru/olympiad/events/neoai) |
 
-**Данные и классический ML**  
-`Python` · `NumPy` · `pandas` · `scikit-learn` · `LightGBM`
+<details>
+<summary>Математика и информатика · 2025</summary>
 
-**Deep Learning · NLP · CV**  
-`PyTorch` · `TensorFlow / Keras` · `Transformers` · `OpenCV`
+- Призёр регионального этапа ВсОШ по информатике.
+- Призёр олимпиады имени Леонарда Эйлера и олимпиады «Физтех» по математике.
+- Призёр открытых олимпиад школьников по математике и информатике.
 
-**RL и дообучение LLM**  
-`Stable-Baselines3` · `Gymnasium` · `TRL` · `PEFT / LoRA`
+</details>
 
-**Инструменты**  
-`Git` · `Jupyter` · `Google Colab`
+## Kaggle
+
+[@anazemcev](https://www.kaggle.com/anazemcev) · **Competitions Expert** · **Notebooks Expert**
+
+- 🥈 **Серебро** · [Enveda CASMI 2026](https://www.kaggle.com/competitions/enveda-CASMI26-molecule-id-mass-spectra) — идентификация молекул по масс-спектрам.
+- 🥈 **Серебро** · [Google Gemma 4 Developer Agent](https://www.kaggle.com/competitions/gemma-4-developer-agent) — разработка агента для решения задач программирования.
+- 🥉 **Бронза** · [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection) — выявление патологий коленного сустава по медицинским изображениям.
+
+## Открытые проекты
+
+**[Прогноз оценок книг · НТО](https://github.com/nazemcevartem/Solution-NTO-AI-2026-)**  
+В личном туре объединил текстовые эмбеддинги с историей оценок читателей и статистикой по книгам и авторам. Обучил LightGBM и проверил модель на более поздних оценках.
+
+**[От LunarLander до дообучения Qwen](https://github.com/nazemcevartem/rl-from-lander-to-llm)**  
+В учебном ноутбуке собрал эксперименты с PPO и DQN в Gymnasium, а также с DPO и GRPO для Qwen2.5. Для GSM8K написал отдельные функции награды за формат ответа и его правильность.
+
+**[Подсчёт людей по картам плотности](https://github.com/nazemcevartem/crowd-density-counter)**  
+Обучил свёрточную сеть предсказывать карту плотности людей на изображении. В функции потерь учитываю и локальную ошибку карты, и ошибку итогового подсчёта.
 
 ---
 
-**Связаться:** [Telegram · @artemnazemtsev](https://t.me/artemnazemtsev)
+`Python` · `C++` · `PyTorch` · `Transformers` · `LightGBM` · `scikit-learn` · `TensorFlow`
